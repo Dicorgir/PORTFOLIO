@@ -1,0 +1,398 @@
+
+
+/* Estilos base para móvil */
+@media screen and (max-width: 768px) {
+    
+    /* HEADER Y HERO SECTION */
+    .header-content {
+        padding: 20px 15px !important;
+        min-height: 100vh;
+    }
+    
+    .hero-section {
+        flex-direction: column !important;
+        text-align: center !important;
+        gap: 30px !important;
+    }
+    
+    .profile-container {
+        order: 1;
+    }
+    
+    .profile-image {
+        width: 180px !important;
+        height: 180px !important;
+        margin: 0 auto;
+    }
+    
+    .profile-image img {
+        width: 100% !important;
+        height: 100% !important;
+    }
+    
+    .hero-text {
+        order: 2;
+        max-width: 100% !important;
+    }
+    
+    .hero-title {
+        font-size: 2.2rem !important;
+        line-height: 1.2 !important;
+    }
+    
+    .hero-title .name,
+    .hero-title .surname {
+        display: block !important;
+        font-size: 2rem !important;
+    }
+    
+    .hero-subtitle {
+        font-size: 1.1rem !important;
+        margin: 15px 0 !important;
+    }
+    
+    .hero-description {
+        font-size: 1rem !important;
+        line-height: 1.6 !important;
+        margin: 20px 0 !important;
+    }
+    
+    .hero-buttons {
+        flex-direction: column !important;
+        gap: 12px !important;
+        width: 100% !important;
+    }
+    
+    .hero-buttons .btn {
+        width: 100% !important;
+        padding: 15px 20px !important;
+        font-size: 1rem !important;
+        justify-content: center !important;
+    }
+    
+    /* SWITCH DE TEMA */
+    .switch {
+        position: fixed !important;
+        top: 20px !important;
+        right: 20px !important;
+        z-index: 9999 !important;
+        transform: scale(0.8) !important;
+    }
+    
+    /* NAVEGACIÓN */
+    .scroll-indicator {
+        bottom: 30px !important;
+        font-size: 0.9rem !important;
+    }
+    
+    /* SECCIONES GENERALES */
+    section {
+        padding: 40px 15px !important;
+        margin: 0 !important;
+    }
+    
+    section h2 {
+        font-size: 2rem !important;
+        margin-bottom: 30px !important;
+        text-align: center !important;
+    }
+    
+    /* ABOUT SECTION */
+    .about-container {
+        flex-direction: column !important;
+        text-align: center !important;
+        gap: 30px !important;
+    }
+    
+    .about-image {
+        order: 1;
+        max-width: 200px !important;
+        margin: 0 auto !important;
+    }
+    
+    .about-content {
+        order: 2;
+        max-width: 100% !important;
+    }
+    
+    .about-stats {
+        display: grid !important;
+        grid-template-columns: 1fr 1fr !important;
+        gap: 20px !important;
+        margin: 30px 0 !important;
+    }
+    
+    .stat-item {
+        text-align: center !important;
+        padding: 15px !important;
+    }
+    
+    .stat-number {
+        font-size: 1.8rem !important;
+    }
+    
+    .stat-label {
+        font-size: 0.9rem !important;
+    }
+    
+    .btn-download-cv {
+        width: 100% !important;
+        padding: 15px !important;
+        justify-content: center !important;
+    }
+    
+    /* PROJECTS SECTION */
+    .swiper {
+        padding: 20px 0 !important;
+    }
+    
+    .project-slide {
+        width: 280px !important;
+        height: 380px !important;
+        margin: 0 10px !important;
+    }
+    
+    .project-content {
+        padding: 20px !important;
+    }
+    
+    .project-content h2 {
+        font-size: 1.3rem !important;
+        margin-bottom: 15px !important;
+    }
+    
+    .project-content p {
+        font-size: 0.9rem !important;
+        line-height: 1.5 !important;
+    }
+    
+    .project-links {
+        flex-direction: column !important;
+        gap: 10px !important;
+    }
+    
+    .project-links a {
+        width: 100% !important;
+        padding: 10px !important;
+        text-align: center !important;
+        font-size: 0.9rem !important;
+    }
+    
+    /* SKILLS SECTION */
+    .skills {
+        grid-template-columns: repeat(2, 1fr) !important;
+        gap: 15px !important;
+    }
+    
+    .skill {
+        padding: 15px 10px !important;
+        text-align: center !important;
+    }
+    
+    .skill img {
+        width: 40px !important;
+        height: 40px !important;
+    }
+    
+    .skill p {
+        font-size: 0.8rem !important;
+        margin-top: 8px !important;
+    }
+    
+    .skills-category h3 {
+        font-size: 1.3rem !important;
+        margin: 30px 0 20px 0 !important;
+    }
+    
+    /* CERTIFICATES SECTION */
+    .certificates {
+        grid-template-columns: 1fr !important;
+        gap: 20px !important;
+    }
+    
+    .certificate {
+        padding: 20px !important;
+    }
+    
+    .certificate h3 {
+        font-size: 1.2rem !important;
+        line-height: 1.3 !important;
+    }
+    
+    .certificate-description {
+        font-size: 0.9rem !important;
+        line-height: 1.5 !important;
+    }
+    
+    .certificate-skills {
+        flex-wrap: wrap !important;
+        gap: 8px !important;
+    }
+    
+    .skill-tag {
+        font-size: 0.7rem !important;
+        padding: 4px 8px !important;
+    }
+    
+    .pdf-preview {
+        height: 150px !important;
+        margin: 15px 0 !important;
+    }
+    
+    .btn-credential {
+        width: 100% !important;
+        padding: 12px !important;
+        text-align: center !important;
+    }
+    
+    /* CONTACT SECTION */
+    .contact-container {
+        padding: 20px !important;
+    }
+    
+    .contact-intro {
+        font-size: 1rem !important;
+        margin-bottom: 30px !important;
+    }
+    
+    .contact-info {
+        gap: 20px !important;
+    }
+    
+    .contact-item {
+        flex-direction: column !important;
+        text-align: center !important;
+        padding: 20px !important;
+    }
+    
+    .contact-icon {
+        font-size: 2rem !important;
+        margin-bottom: 10px !important;
+    }
+    
+    .contact-details h4 {
+        font-size: 1.1rem !important;
+        margin-bottom: 8px !important;
+    }
+    
+    .contact-details a {
+        font-size: 0.9rem !important;
+    }
+    
+    .contact-buttons {
+        flex-direction: column !important;
+        gap: 15px !important;
+        margin-top: 30px !important;
+    }
+    
+    .btn-contact {
+        width: 100% !important;
+        padding: 15px !important;
+        text-align: center !important;
+        font-size: 1rem !important;
+    }
+    
+    /* PDF MODAL EN MÓVIL */
+    .pdf-modal-content {
+        width: 95vw !important;
+        height: 90vh !important;
+        margin: 5vh auto !important;
+    }
+    
+    .pdf-modal-header {
+        padding: 15px !important;
+        flex-direction: column !important;
+        gap: 10px !important;
+        text-align: center !important;
+    }
+    
+    .pdf-modal-title {
+        font-size: 1rem !important;
+        line-height: 1.3 !important;
+    }
+    
+    .pdf-modal-close {
+        padding: 10px 20px !important;
+        font-size: 0.9rem !important;
+    }
+    
+    /* MEJORAS DE USABILIDAD MÓVIL */
+    * {
+        -webkit-tap-highlight-color: transparent !important;
+    }
+    
+    button, a, .btn {
+        min-height: 44px !important;
+        min-width: 44px !important;
+    }
+    
+    /* SCROLL SUAVE */
+    html {
+        scroll-behavior: smooth !important;
+    }
+    
+    /* OPTIMIZACIONES DE PERFORMANCE */
+    img {
+        image-rendering: optimizeQuality !important;
+    }
+    
+    .swiper-slide {
+        will-change: transform !important;
+    }
+}
+
+/* DISPOSITIVOS MUY PEQUEÑOS (menos de 480px) */
+@media screen and (max-width: 480px) {
+    .hero-title {
+        font-size: 1.8rem !important;
+    }
+    
+    .hero-title .name,
+    .hero-title .surname {
+        font-size: 1.6rem !important;
+    }
+    
+    .project-slide {
+        width: 260px !important;
+        height: 360px !important;
+    }
+    
+    .skills {
+        grid-template-columns: 1fr !important;
+    }
+    
+    .about-stats {
+        grid-template-columns: 1fr !important;
+    }
+}
+
+/* ORIENTACIÓN HORIZONTAL EN MÓVIL */
+@media screen and (max-height: 500px) and (orientation: landscape) {
+    .header-content {
+        min-height: auto !important;
+        padding: 20px 15px !important;
+    }
+    
+    .hero-section {
+        flex-direction: row !important;
+        align-items: center !important;
+    }
+    
+    .profile-image {
+        width: 120px !important;
+        height: 120px !important;
+    }
+    
+    .hero-title {
+        font-size: 1.5rem !important;
+    }
+    
+    .hero-buttons {
+        flex-direction: row !important;
+        flex-wrap: wrap !important;
+    }
+    
+    .hero-buttons .btn {
+        width: calc(50% - 5px) !important;
+    }
+}

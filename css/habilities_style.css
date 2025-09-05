@@ -1,0 +1,281 @@
+/* ...existing code... */
+
+/* ===== SECCIÓN DE HABILIDADES MEJORADA ===== */
+#skills {
+    /* Usar el mismo fondo que el resto del proyecto */
+    background: var(--bg-primary, #f8f9fa);
+    padding: 80px 20px;
+    position: relative;
+    overflow: hidden;
+    transition: all 0.3s ease;
+}
+
+/* Tema claro - usar el fondo principal del proyecto */
+[data-theme="light"] #skills,
+#skills {
+    background: var(--bg-primary, #f8f9fa);
+}
+
+/* Tema oscuro - usar el fondo principal del proyecto */
+[data-theme="dark"] #skills {
+    background: var(--bg-primary, #1a1a1a);
+}
+
+/* Ajustar el patrón de puntos para que sea más sutil con el fondo uniforme */
+#skills::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><circle cx="50" cy="50" r="1" fill="rgba(102,126,234,0.05)"/></svg>') repeat;
+    background-size: 80px 80px;
+    pointer-events: none;
+    transition: opacity 0.3s ease;
+    opacity: 0.3;
+}
+
+/* Ajustar el patrón de puntos según el tema */
+[data-theme="dark"] #skills::before {
+    background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><circle cx="50" cy="50" r="1" fill="rgba(102,126,234,0.08)"/></svg>') repeat;
+    background-size: 80px 80px;
+    opacity: 0.2;
+}
+
+#skills h2 {
+    text-align: center;
+    font-size: 3rem;
+    margin-bottom: 20px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    position: relative;
+    z-index: 1;
+}
+
+.skills-category {
+    margin-bottom: 60px;
+    position: relative;
+    z-index: 1;
+}
+
+.skills-category h3 {
+    text-align: center;
+    font-size: 1.8rem;
+    margin-bottom: 30px;
+    /* Color que se adapta al tema */
+    color: var(--text-primary, #2d3748);
+    position: relative;
+    display: inline-block;
+    width: 100%;
+    transition: color 0.3s ease;
+}
+
+/* Colores de texto por tema */
+[data-theme="light"] .skills-category h3 {
+    color: #2d3748;
+}
+
+[data-theme="dark"] .skills-category h3 {
+    color: #e2e8f0;
+}
+
+.skills-category h3::after {
+    content: '';
+    position: absolute;
+    bottom: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 60px;
+    height: 4px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    border-radius: 2px;
+}
+
+.skills {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+    gap: 25px;
+    justify-content: center;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.skill {
+    /* Fondo que se adapta al tema */
+    background: var(--card-bg, rgba(255, 255, 255, 0.9));
+    border-radius: 20px;
+    padding: 25px 15px;
+    text-align: center;
+    transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    position: relative;
+    overflow: hidden;
+    backdrop-filter: blur(10px);
+    border: 1px solid var(--border-color, rgba(255, 255, 255, 0.2));
+    box-shadow: var(--card-shadow, 0 8px 32px rgba(31, 38, 135, 0.15), 0 2px 8px rgba(31, 38, 135, 0.1));
+}
+
+/* Tema claro - Cards */
+[data-theme="light"] .skill,
+.skill {
+    background: rgba(255, 255, 255, 0.9);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    box-shadow: 
+        0 8px 32px rgba(31, 38, 135, 0.15),
+        0 2px 8px rgba(31, 38, 135, 0.1);
+}
+
+/* Tema oscuro - Cards */
+[data-theme="dark"] .skill {
+    background: rgba(45, 55, 72, 0.8);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    box-shadow: 
+        0 8px 32px rgba(0, 0, 0, 0.3),
+        0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+.skill::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+    transition: left 0.6s;
+}
+
+/* Efecto de brillo en tema oscuro */
+[data-theme="dark"] .skill::before {
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.1), transparent);
+}
+
+.skill:hover::before {
+    left: 100%;
+}
+
+.skill:hover {
+    transform: translateY(-12px) scale(1.05);
+}
+
+/* Hover en tema claro */
+[data-theme="light"] .skill:hover,
+.skill:hover {
+    box-shadow: 
+        0 20px 40px rgba(102, 126, 234, 0.25),
+        0 10px 20px rgba(102, 126, 234, 0.15);
+    background: rgba(255, 255, 255, 0.95);
+}
+
+/* Hover en tema oscuro */
+[data-theme="dark"] .skill:hover {
+    box-shadow: 
+        0 20px 40px rgba(102, 126, 234, 0.4),
+        0 10px 20px rgba(102, 126, 234, 0.3);
+    background: rgba(45, 55, 72, 0.95);
+}
+
+.skill img {
+    width: 50px;
+    height: 50px;
+    margin-bottom: 15px;
+    transition: all 0.3s ease;
+    filter: grayscale(20%);
+}
+
+.skill:hover img {
+    transform: scale(1.1) rotate(5deg);
+    filter: grayscale(0%) brightness(1.1);
+}
+
+.skill p {
+    margin: 0;
+    font-weight: 600;
+    font-size: 0.9rem;
+    color: var(--text-primary, #2d3748);
+    transition: color 0.3s ease;
+}
+
+/* Texto en tema claro */
+[data-theme="light"] .skill p,
+.skill p {
+    color: #2d3748;
+}
+
+/* Texto en tema oscuro */
+[data-theme="dark"] .skill p {
+    color: #e2e8f0;
+}
+
+.skill:hover p {
+    color: #667eea;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    #skills {
+        padding: 60px 20px;
+    }
+    
+    #skills h2 {
+        font-size: 2.5rem;
+    }
+    
+    .skills {
+        grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+        gap: 15px;
+        padding: 15px;
+    }
+    
+    .skill {
+        padding: 20px 10px;
+    }
+    
+    .skill img {
+        width: 40px;
+        height: 40px;
+    }
+    
+    .skills-category {
+        margin-bottom: 50px;
+    }
+    
+    .skills-category h3 {
+        font-size: 1.5rem;
+    }
+}
+
+@media (max-width: 480px) {
+    #skills {
+        padding: 50px 15px;
+    }
+    
+    #skills h2 {
+        font-size: 2rem;
+    }
+    
+    .skills {
+        grid-template-columns: repeat(auto-fit, minmax(80px, 1fr));
+        gap: 10px;
+        padding: 10px;
+    }
+    
+    .skill {
+        padding: 15px 8px;
+    }
+    
+    .skill p {
+        font-size: 0.8rem;
+    }
+    
+    .skills-category {
+        margin-bottom: 40px;
+    }
+    
+    .skills-category h3 {
+        font-size: 1.3rem;
+    }
+}

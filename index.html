@@ -1,0 +1,1176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
+    <meta name="format-detection" content="telephone=no">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <title>Mi Portafolio Personal</title>
+    <link rel="icon" href="img/logo_DC.png" type="image/x-icon">
+    <link rel="stylesheet" href="css/switch_style.css">
+    <link rel="stylesheet" href="css/general_style.css">
+    <link rel="stylesheet" href="css/github_button.css">
+    <link rel="stylesheet" href="css/social_media_style.css">
+    <link rel="stylesheet" href="css/mobile_responsive.css">
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css"
+    />
+    <!-- Mover el script de Swiper al head para que se cargue antes -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.js"></script>
+    <!-- Poner el script para enviar correos -->
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    <!-- Agregar más meta tags -->
+    <meta name="description" content="Diego Cornejo - Desarrollador Full Stack especializado en Angular, Java y aplicaciones multiplataforma">
+    <meta name="keywords" content="desarrollador, full stack, angular, java, javascript">
+    <meta property="og:title" content="Diego Cornejo - Desarrollador Full Stack">
+</head>
+<body>
+    <!-- HTML -->
+    <header>
+        <div class="header-content">
+            <div class="hero-section">
+                <div class="profile-container">
+                    <div class="profile-image">
+                        <img src="img/imagen_personal_dibujo.png" alt="Diego Cornejo" />
+                        <div class="profile-glow"></div>
+                    </div>
+                </div>
+                
+                <div class="hero-text">
+                    <div class="greeting">
+                        <span class="wave">👋</span>
+                        <span>¡Hola! Soy</span>
+                    </div>
+                    
+                    <h1 class="hero-title">
+                        <span class="name">Diego André</span>
+                        <span class="surname">Cornejo Giraldo</span>
+                    </h1>
+                    
+                    <div class="hero-subtitle">
+                        <span class="typing-text" id="typing-text"></span>
+                        <span class="cursor">|</span>
+                    </div>
+                    
+                    <p class="hero-description">
+                        Desarrollador <span class="highlight">Full Stack</span> especializado en 
+                        <span class="highlight">aplicaciones multiplataforma</span> y desarrollo web. 
+                        Transformo ideas en <span class="highlight">soluciones digitales</span> innovadoras.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#projects" class="btn btn-primary">
+                            <span>🚀</span>
+                            Ver Proyectos
+                        </a>
+                        <a href="#contact" class="btn btn-secondary">
+                            <span>📬</span>
+                            Contáctame
+                        </a>
+                        <a href="#skills" class="btn btn-outline">
+                            <span>🛠️</span>
+                            Ver Habilidades
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="scroll-indicator">
+                <div class="scroll-text">Desliza hacia abajo</div>
+                <div class="scroll-arrow">↓</div>
+            </div>
+        </div>
+
+        <div style="position: absolute; top: 30px; right: 30px; z-index: 1000;">
+            <label class="switch">
+                <input type="checkbox">
+                <span class="slider round"></span>
+            </label>
+            <script>
+                const toggleSwitch = document.querySelector('.switch input[type="checkbox"]');
+                const currentTheme = localStorage.getItem('theme') ? localStorage.getItem('theme') : null;
+            
+                if (currentTheme) {
+                    document.documentElement.setAttribute('data-theme', currentTheme);
+            
+                    if (currentTheme === 'dark') {
+                        toggleSwitch.checked = true;
+                    }
+                }
+            
+                toggleSwitch.addEventListener('change', function(e) {
+                    if (e.target.checked) {
+                        document.documentElement.setAttribute('data-theme', 'dark');
+                        localStorage.setItem('theme', 'dark');
+                    } else {
+                        document.documentElement.setAttribute('data-theme', 'light');
+                        localStorage.setItem('theme', 'light');
+                    }
+                });
+            </script>
+        <link rel="stylesheet" href="css/styles.css">
+    </header>
+
+    <section id="about">
+        <h2>Sobre mí</h2>
+        <div class="about-container">
+            <div class="about-image">
+                <!-- Reemplaza esta URL con tu foto personal -->
+                <img src="img/Foto_Personal.png" alt="Diego Cornejo - Desarrollador Full Stack" />
+            </div>
+            <div class="about-content">
+                <p>
+                    ¡Hola! Soy <span class="highlight">Diego André Cornejo Giraldo</span>, un desarrollador apasionado por la tecnología y la programación. Me especializo en el <span class="highlight">desarrollo de aplicaciones multiplataforma y web</span>, siempre buscando crear soluciones innovadoras y eficientes.
+                </p>
+                <p>
+                    Mi experiencia abarca desde el <span class="highlight">desarrollo frontend</span> con tecnologías como HTML5, CSS3, JavaScript y Angular, hasta el <span class="highlight">desarrollo backend</span> con Java, Python, PHP y bases de datos. Me gusta mantenerme actualizado con las últimas tendencias tecnológicas y aplicar buenas prácticas en cada proyecto.
+                </p>
+                <p>
+                    Cuando no estoy programando, disfruto aprendiendo nuevas tecnologías, contribuyendo a proyectos de código abierto y compartiendo conocimientos con la comunidad de desarrolladores.
+                </p>
+                
+                <div class="about-stats">
+                    <div class="stat-item">
+                        <span class="stat-number">2+</span>
+                        <span class="stat-label">Años de Experiencia</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">15+</span>
+                        <span class="stat-label">Proyectos Completados</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">10+</span>
+                        <span class="stat-label">Tecnologías Dominadas</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">13</span>
+                        <span class="stat-label">Certificaciones</span>
+                    </div>
+                </div>
+
+                <div class="about-cta">
+                    <a href="pdf/CV_Diego_Andre_Cornejo_Giraldo.pdf" download="CV_Diego_Cornejo.pdf" class="btn-download-cv">
+                        <span>📄</span>
+                        Descargar CV
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects">
+        <h2>Proyectos</h2>
+        <div class="swiper">
+            <div class="swiper-wrapper" id="project-list">
+                <!-- Los proyectos de GitHub se cargarán aquí dinámicamente -->
+            </div>
+            <div class="swiper-pagination"></div>
+        </div>
+    </section>
+    <link rel="stylesheet" href="css/habilities_style.css">
+    <section id="skills">
+        <h2>Habilidades</h2>
+        <div class="skills-category">
+            <h3>Lenguajes de Programación</h3>
+            <div class="skills">
+                <div class="skill">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" />
+                    <p>HTML5</p>
+                </div>
+                <div class="skill">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS3">
+                    <p>CSS3</p>
+                </div>
+                <div class="skill">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" alt="JavaScript"/>
+                    <p>JavaScript</p>
+                </div>
+                <div class="skill">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" alt="TypeScript"/>
+                    <p>TypeScript</p>
+                </div>
+                <div class="skill">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kotlin/kotlin-original.svg" alt="Kotlin"/>
+                    <p>Kotlin</p>
+                </div>
+                <div class="skill">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-original.svg" alt="C#"/>
+                    <p>C#</p>
+                </div>
+                <div class="skill">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" alt="Java"/>
+                    <p>Java</p>
+                </div>
+                <div class="skill">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" alt="Python"/>
+                    <p>Python</p>
+                </div>
+                <div class="skill">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg" alt="PHP"/>
+                    <p>PHP</p>
+                </div>
+            </div>
+            <h3>IDEs Utilizados</h3>
+            <div class="skills">
+                <div class="skill">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/f/f5/Notepad_plus_plus.png" alt="notepad">
+                    <p>NotePad++</p>
+                </div>
+                <div class="skill">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/intellij/intellij-original.svg" alt="Intellij"/>
+                    <p>Intellij</p>
+                </div>
+                <div class="skill">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/eclipse/eclipse-original.svg" alt="Eclipse"/>
+                    <p>Eclipse</p>
+                </div>
+                <div class="skill">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/netbeans/netbeans-original.svg" alt="Netbeans"/>
+                    <p>Netbeans</p>
+                </div>
+                <div class="skill">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/androidstudio/androidstudio-original.svg" alt="Android Studio"/>
+                    <p>Android Studio</p>
+                </div>
+                <div class="skill">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" alt="VS Code"/>
+                    <p>VS Code</p>
+                </div>
+                <div class="skill">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/visualstudio/visualstudio-original.svg" alt="Visual Studio"/>
+                    <p>Visual Studio</p>
+                </div>
+                <div class="skill">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pycharm/pycharm-original.svg" alt="Pycharm"/>
+                    <p>Pycharm</p>
+                </div>
+                <div class="skill">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/phpstorm/phpstorm-original.svg" alt="PHPStorm"/>
+                    <p>PHPStorm</p>
+                </div>
+                <div class="skill">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/webstorm/webstorm-original.svg" alt="WebStorm"/>
+                    <p>WebStorm</p>
+                </div>
+            </div>
+            <h3>FrameWorks y Librerías Utilizadas</h3>
+            <div class="skills">
+                <div class="skill">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bootstrap/bootstrap-original.svg" alt="BootStrap"/>
+                    <p>BootStrap</p>
+                </div>
+                <div class="skill">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" alt="Tailwind"/>
+                    <p>Tailwind</p>
+                </div>
+                <div class="skill">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jquery/jquery-original.svg" alt="JQuery"/>
+                    <p>JQuery</p>
+                </div>
+                <div class="skill">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" alt="Node-Js"/>
+                    <p>Node-Js</p>
+                </div>
+                <div class="skill">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/django/django-plain.svg" alt="Django"/>
+                    <p>Django</p>
+                </div>
+                <div class="skill">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/angular/angular-original.svg" alt="Angular"/>
+                    <p>Angular</p>
+                </div>
+                <div class="skill">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/spring/spring-original.svg" alt="SpringBoot"/>
+                    <p>SpringBoot</p>
+                </div>
+                <div class="skill">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/laravel/laravel-original.svg" alt="Laravel"/>
+                    <p>Laravel</p>
+                </div>
+                <div class="skill">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/hibernate/hibernate-original.svg" alt="Hibernate"/>
+                    <p>Hibernate</p>
+                </div>
+                <div class="skill">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/junit/junit-original.svg" alt="JUnit5"/>
+                    <p>JUnit5</p>
+                </div>
+                <div class="skill">
+                    <img src="https://www.4x-treme.com/wp-content/uploads/2022/01/download-removebg-preview.png" alt="JasperReports">
+                    <p>JasperReports</p>
+                </div>
+                <div class="skill">
+                    <img src="https://cdn.phaser.io/images/logo/phaser-planet-web.png" alt="phaser">
+                    <p>Phaser JS</p>
+                </div>
+                <div class="skill">
+                    <img src="https://user-images.githubusercontent.com/46412508/170405943-e75458ec-6cb4-462e-91ba-43c861a3d6cf.png" alt="pygame">
+                    <p>PyGame</p>
+                </div>
+                <div class="skill">
+                    <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiI0t0Y9CTxpGbvzomIpNd5bb4e-8lny0qrPJLBygCDMTNroCdk7FH9icIGwHPO7-SdPYBZWnvs7-I7aSf1F03kmFlFsCMdKNBMFd7B8_VGkxMQgKYhYHXJy76TxjdJERo_tNuoxkn3QgU/s200/tkinter-pluma.png" alt="tkinter">
+                    <p>Tkinter</p>
+                </div>
+            </div>
+            <h3>Bases de Datos</h3>
+            <div class="skills">
+                <div class="skill">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mariadb/mariadb-original.svg" alt="MariaDB"/>
+                    <p>MariaDB</p>
+                </div>
+                <div class="skill">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" alt="MySQL"/>
+                    <p>MySQL</p>
+                </div>
+                <div class="skill">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sqlite/sqlite-original.svg" alt="SQLite"/>
+                    <p>SQLite</p>
+                </div>
+                <div class="skill">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original.svg" alt="MongoDB"/>
+                    <p>MongoDB</p>
+                </div>
+                <div class="skill">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" alt="PostgreSQL"/>
+                    <p>PostgreSQL</p>
+                </div>
+                <div class="skill">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/firebase/firebase-original.svg" alt="FireBase"/>
+                    <p>FireBase</p>
+                </div>
+            </div>
+            <h3>Control de Versiones</h3>
+            <div class="skills">
+                <div class="skill">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" alt="Git"/>
+                    <p>Git</p>
+                </div>
+                <div class="skill">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" alt="GitHub"/>
+                    <p>GitHub</p>
+                </div>
+            </div>
+            <h3>Herramientas de Desarrollo</h3>
+            <div class="skills">
+                <div class="skill">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/maven/maven-original.svg" alt="Maven" />
+                    <p>Maven</p>
+                </div>
+                <div class="skill">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/gradle/gradle-original.svg" alt="Gradle" />
+                    <p>Gradle</p>
+                </div>
+                <div class="skill">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/blender/blender-original.svg" />
+                    <p>Blender</p>
+                </div>
+                <div class="skill">
+                    <img src="https://forum.obsidian.md/uploads/default/original/3X/9/f/9f1b5b46aed533f5386cf276ab2cdce48cbd2e25.png" alt="obsidian">
+                    <p>Obsidian</p>
+                </div>
+                <div class="skill">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/notion/notion-original.svg" alt="Notion" />
+                    <p>Notion</p>
+                </div>
+            </div>
+            <h3>Sistemas Operativos</h3>
+            <div class="skills">
+                <div class="skill">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" alt="Linux"/>
+                    <p>Linux</p>
+                </div>
+                <div class="skill">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/windows11/windows11-original.svg" alt="Windows"/>
+                    <p>Windows</p>
+                </div>
+                <div class="skill">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/apple/apple-original.svg" alt="Apple" />
+                    <p>Apple</p>
+                </div>
+            </div>
+            <h3>Contenedores y Despliegue</h3>
+            <div class="skills">
+                <div class="skill">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" alt="Docker" />
+                    <p>Docker</p>
+                </div>
+            </div>
+    </section>
+
+    <section id="certificates">
+        <h2>Certificados</h2>
+        <div class="certificates">
+            <!-- Los certificados se cargarán dinámicamente aquí -->
+        </div>
+    </section>
+
+    <section id="contact">
+        <div class="contact-container">
+            <h2>¡Hablemos!</h2>
+            <p class="contact-intro">¿Tienes un proyecto en mente? ¡Me encantaría escucharte!</p>
+            
+            <div class="contact-content">
+                <!-- Información básica de contacto -->
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <span class="contact-icon">📧</span>
+                        <div class="contact-details">
+                            <h4>Email</h4>
+                            <a href="mailto:dicorgir@gmail.com">dicorgir@gmail.com</a>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <span class="contact-icon">📱</span>
+                        <div class="contact-details">
+                            <h4>WhatsApp</h4>
+                            <a href="https://wa.me/573008071111" target="_blank">+64 645 74 32 37</a>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <span class="contact-icon">💼</span>
+                        <div class="contact-details">
+                            <h4>LinkedIn</h4>
+                            <a href="https://www.linkedin.com/in/diegocornejo/" target="_blank">diego-cornejo</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Botones de contacto rápido -->
+                    <div class="contact-buttons">
+                        <a href="https://wa.me/573008071111?text=¡Hola%20Diego!%20Me%20interesa%20tu%20trabajo." 
+                           target="_blank" class="btn-contact whatsapp">
+                            💬 WhatsApp
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Formulario corregido -->
+                <div class="contact-form-wrapper">
+                    <form id="contact-form" class="contact-form">
+                        <div class="form-status" id="form-status"></div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+    <link rel="stylesheet" href="css/contact_style.css">
+
+    <script>
+        // Script simplificado del formulario
+        document.getElementById('contact-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const statusDiv = document.getElementById('form-status');
+            
+            // Mostrar mensaje de éxito
+            statusDiv.textContent = '✅ ¡Mensaje enviado! Te responderé pronto.';
+            statusDiv.className = 'form-status show success';
+            
+            // Limpiar formulario
+            this.reset();
+            
+            // Ocultar mensaje después de 4 segundos
+            setTimeout(() => {
+                statusDiv.classList.remove('show');
+            }, 4000);
+        });
+
+        // Esperar a que el DOM esté completamente cargado
+        document.addEventListener('DOMContentLoaded', function() {
+            console.log('🚀 DOM Cargado - Iniciando aplicación');
+            
+            const username = 'Dicorgir';
+            const projectList = document.getElementById('project-list');
+
+            // Variables de cache
+            let projectsCache = JSON.parse(localStorage.getItem('github_projects_cache')) || null;
+            let lastFetchTime = parseInt(localStorage.getItem('github_projects_timestamp')) || 0;
+            const CACHE_DURATION = 10 * 60 * 1000; // 10 minutos
+
+            // Función principal para obtener proyectos de GitHub
+            async function fetchGitHubProjects() {
+                const currentTime = Date.now();
+                
+                // Verificar cache
+                if (projectsCache && (currentTime - lastFetchTime) < CACHE_DURATION) {
+                    console.log('📦 Usando proyectos desde cache');
+                    console.log('Cache válido:', projectsCache.length, 'proyectos');
+                    displayProjects(projectsCache);
+                    return;
+                }
+
+                console.log('🔄 Cache expirado o no existe. Obteniendo de GitHub...');
+
+                try {
+                    console.log(`🌐 Fetching: https://api.github.com/users/${username}/repos`);
+                    
+                    const response = await fetch(`https://api.github.com/users/${username}/repos?per_page=20&sort=updated`, {
+                        headers: {
+                            'Accept': 'application/vnd.github.v3+json',
+                            'User-Agent': 'Portfolio-Website'
+                        }
+                    });
+                    
+                    if (!response.ok) {
+                        throw new Error(`GitHub API Error: ${response.status} - ${response.statusText}`);
+                    }
+                    
+                    const repos = await response.json();
+                    console.log(`✅ Repositorios obtenidos: ${repos.length}`);
+                    
+                    // Filtrar repositorios
+                    const filteredRepos = repos
+                        .filter(repo => {
+                            const isValid = !repo.fork && !repo.private && repo.description;
+                            console.log(`📋 Repo: ${repo.name} - Fork: ${repo.fork}, Private: ${repo.private}, Description: ${!!repo.description} -> ${isValid ? '✅' : '❌'}`);
+                            return isValid;
+                        })
+                        .sort((a, b) => new Date(b.updated_at) - new Date(a.updated_at))
+                        .slice(0, 8);
+
+                    console.log(`🎯 Repositorios filtrados: ${filteredRepos.length}`);
+
+                    // Procesar imágenes
+                    const reposWithImages = await processRepositoryImages(filteredRepos);
+
+                    // Guardar en cache
+                    projectsCache = reposWithImages;
+                    lastFetchTime = currentTime;
+                    localStorage.setItem('github_projects_cache', JSON.stringify(reposWithImages));
+                    localStorage.setItem('github_projects_timestamp', currentTime.toString());
+                    
+                    console.log('💾 Proyectos guardados en cache:', reposWithImages.length);
+                    displayProjects(reposWithImages);
+                    
+                } catch (error) {
+                    console.error('💥 Error al obtener proyectos:', error);
+            
+                    // Intentar usar cache como fallback
+                    if (projectsCache && projectsCache.length > 0) {
+                        console.log('📦 Usando cache como fallback');
+                        displayProjects(projectsCache);
+                    } else {
+                        console.log('⚠️ No hay cache disponible, mostrando proyectos de ejemplo');
+                        displayFallbackProjects();
+                    }
+                }
+            }
+
+            // Procesar imágenes de repositorios
+            async function processRepositoryImages(repos) {
+                console.log('🖼️ Procesando imágenes para', repos.length, 'repositorios...');
+        
+                const results = await Promise.allSettled(
+                    repos.map(async (repo) => {
+                        try {
+                            const imageUrl = await findRepositoryImage(repo);
+                            if (imageUrl) {
+                                repo.imageUrl = imageUrl;
+                                console.log(`✅ Imagen encontrada para ${repo.name}: ${imageUrl}`);
+                            } else {
+                                console.log(`⚠️ Sin imagen para ${repo.name}`);
+                            }
+                            return repo;
+                        } catch (error) {
+                            console.error(`❌ Error procesando ${repo.name}:`, error.message);
+                            return repo;
+                        }
+                    })
+                );
+
+                return results
+                    .filter(result => result.status === 'fulfilled')
+                    .map(result => result.value);
+            }
+
+            // Buscar imagen en repositorio
+            async function findRepositoryImage(repo) {
+                console.log(`🔍 Buscando imagen para: ${repo.name}`);
+        
+                try {
+                    // Intentar encontrar README
+                    const readmeContent = await fetchReadmeContent(repo);
+                    if (readmeContent) {
+                        const imageUrl = extractImageFromMarkdown(readmeContent, repo);
+                        if (imageUrl) {
+                            return imageUrl;
+                        }
+                    }
+                } catch (error) {
+                    console.error(`❌ Error buscando imagen en ${repo.name}:`, error.message);
+                }
+        
+                return null;
+            }
+
+            // Obtener contenido del README
+            async function fetchReadmeContent(repo) {
+                const readmeVariations = [
+                    { name: 'README.md', branch: 'main' },
+                    { name: 'README.md', branch: 'master' },
+                    { name: 'readme.md', branch: 'main' },
+                    { name: 'readme.md', branch: 'master' }
+                ];
+        
+                for (const variation of readmeVariations) {
+                    try {
+                        const readmeUrl = `https://raw.githubusercontent.com/${username}/${repo.name}/${variation.branch}/${variation.name}`;
+                        console.log(`📖 Intentando: ${readmeUrl}`);
+                        
+                        const response = await fetch(readmeUrl);
+                        
+                        if (response.ok) {
+                            const content = await response.text();
+                            console.log(`✅ README encontrado: ${variation.name} en ${variation.branch}`);
+                            return content;
+                        }
+                    } catch (e) {
+                        console.log(`❌ Error con ${variation.name}: ${e.message}`);
+                    }
+                }
+        
+                return null;
+            }
+
+            // Extraer imagen del markdown
+            function extractImageFromMarkdown(content, repo) {
+                const patterns = [
+                    /<div[^>]*align=["']center["'][^>]*>\s*<img[^>]+src=["']([^"']+)["'][^>]*>\s*<\/div>/gi,
+                    /<img[^>]+src=["']([^"']+)["'][^>]*>/gi,
+                    /(https:\/\/github\.com\/user-attachments\/assets\/[a-f0-9\-]+)/gi,
+                    /!\[.*?\]\((.*?)\)/gi
+                ];
+
+                for (const pattern of patterns) {
+                    const matches = [...content.matchAll(pattern)];
+                    
+                    if (matches.length > 0) {
+                        for (const match of matches) {
+                            let imageUrl = match[1] || match[0];
+                            
+                            if (imageUrl && isValidImageUrl(imageUrl)) {
+                                console.log(`✅ URL válida: ${imageUrl}`);
+                                return imageUrl.trim();
+                            }
+                        }
+                    }
+                }
+        
+                return null;
+            }
+
+            // Validar URL de imagen
+            function isValidImageUrl(url) {
+                if (!url) return false;
+        
+                try {
+                    if (url.includes('github.com/user-attachments/assets/')) {
+                        return true;
+                    }
+            
+                    const urlObj = new URL(url);
+                    const allowedDomains = ['github.com', 'raw.githubusercontent.com', 'user-images.githubusercontent.com'];
+                    return allowedDomains.some(domain => urlObj.hostname.includes(domain));
+                } catch (e) {
+                    return false;
+                }
+            }
+
+            // Mostrar proyectos
+            function displayProjects(repos) {
+                console.log('🎨 Mostrando proyectos:', repos.length);
+
+                if (!repos || repos.length === 0) {
+                    projectList.innerHTML = '<div class="swiper-slide no-projects"><div><h2>No se encontraron proyectos</h2><p>Los proyectos se cargarán próximamente</p></div></div>';
+                    setTimeout(initializeSwiper, 100);
+                    return;
+                }
+
+                projectList.innerHTML = '';
+                
+                repos.forEach((repo, index) => {
+                    const slide = document.createElement('div');
+                    slide.className = 'swiper-slide project-slide';
+                    
+                    // Configurar background
+                    const backgroundStyle = repo.imageUrl ? 
+                        `background: linear-gradient(135deg, rgba(0, 0, 0, 0.7) 0%, rgba(0, 0, 0, 0.5) 50%, rgba(0, 0, 0, 0.7) 100%), url('${repo.imageUrl}') center/cover no-repeat` :
+                        `background: ${getBackgroundByLanguage(repo.language)}`;
+                    
+                    slide.style.cssText = `
+                        width: 350px !important;
+                        height: 450px !important;
+                        flex-shrink: 0 !important;
+                        border-radius: 15px !important;
+                        overflow: hidden !important;
+                        ${backgroundStyle} !important;
+                    `;
+                    
+                    // Crear etiqueta de tecnología principal
+                    const technologyTag = repo.language ? 
+                        `<div class="project-technology">
+                            <span class="tech-icon">${getLanguageIcon(repo.language)}</span>
+                            <span class="tech-name">${repo.language}</span>
+                        </div>` : '';
+
+                    slide.innerHTML = `
+                        <div class="project-content">
+                            <h2>${repo.name}</h2>
+                            <p>${repo.description || 'Proyecto de desarrollo'}</p>
+                            ${technologyTag}
+                            <div class="project-links">
+                                <a href="${repo.html_url}" target="_blank" class="btn-repo">
+                                    <span>👁️</span> Ver Código
+                                </a>
+                                ${repo.homepage ? 
+                                    `<a href="${repo.homepage}" target="_blank" class="btn-demo">
+                                        <span>🚀</span> Ver Demo
+                                    </a>` : ''
+                                }
+                            </div>
+                        </div>
+                    `;
+                    
+                    projectList.appendChild(slide);
+                });
+
+                // Inicializar Swiper después de añadir elementos
+                setTimeout(initializeSwiper, 500);
+            }
+
+            // Proyectos de fallback
+            function displayFallbackProjects() {
+                const fallbackProjects = [
+                    {
+                        name: "Portfolio Personal",
+                        description: "Mi portafolio web personal desarrollado con HTML5, CSS3 y JavaScript",
+                        language: "JavaScript",
+                        html_url: "https://github.com/Dicorgir/portfolio",
+                        homepage: null,
+                        stargazers_count: 0,
+                        forks_count: 0
+                    }
+                ];
+        
+                displayProjects(fallbackProjects);
+            }
+
+            // Funciones auxiliares
+            function getLanguageIcon(language) {
+                const icons = {
+                    'JavaScript': '🟨',
+                    'TypeScript': '🔷',
+                    'Python': '🐍',
+                    'Java': '☕',
+                    'HTML': '🌐',
+                    'CSS': '🎨',
+                    'PHP': '🐘',
+                    'C#': '🔷',
+                    'Kotlin': '🤖',
+                    'default': '📄'
+                };
+                return icons[language] || icons['default'];
+            }
+
+            function getBackgroundByLanguage(language) {
+                const backgrounds = {
+                    'JavaScript': 'linear-gradient(135deg, #f7df1e 0%, #ffeb3b 100%)',
+                    'TypeScript': 'linear-gradient(135deg, #3178c6 0%, #2196f3 100%)',
+                    'Python': 'linear-gradient(135deg, #3776ab 0%, #ffd343 100%)',
+                    'Java': 'linear-gradient(135deg, #ed8b00 0%, #f89820 100%)',
+                    'HTML': 'linear-gradient(135deg, #e34f26 0%, #ff6b35 100%)',
+                    'CSS': 'linear-gradient(135deg, #1572b6 0%, #33a9dc 100%)',
+                    'default': 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)'
+                };
+                return backgrounds[language] || backgrounds['default'];
+            }
+
+            // Inicializar Swiper
+            function initializeSwiper() {
+                console.log('🔄 Inicializando Swiper...');
+
+                if (window.swiper) {
+                    window.swiper.destroy(true, true);
+                }
+
+                const swiperOptions = {
+                    effect: 'coverflow',
+                    grabCursor: true,
+                    centeredSlides: true,
+                    loop: true,
+                    slidesPerView: 'auto',
+                    spaceBetween: isMobile() ? 20 : 30,
+                    coverflowEffect: {
+                        rotate: isMobile() ? 30 : 50,
+                        stretch: 0,
+                        depth: isMobile() ? 80 : 100,
+                        modifier: 1,
+                        slideShadows: true,
+                    },
+                    pagination: {
+                        el: '.swiper-pagination',
+                        clickable: true,
+                        dynamicBullets: true,
+                    },
+                    autoplay: {
+                        delay: isMobile() ? 5000 : 4000,
+                        disableOnInteraction: false,
+                        pauseOnMouseEnter: !isMobile(),
+                    },
+                    // Configuración específica para móvil
+                    touchRatio: isMobile() ? 1.5 : 1,
+                    touchAngle: 45,
+                    touchStartPreventDefault: false,
+                    breakpoints: {
+                        320: {
+                            slidesPerView: 1,
+                            spaceBetween: 15,
+                            coverflowEffect: {
+                                rotate: 20,
+                                stretch: 0,
+                                depth: 60,
+                                modifier: 1,
+                            }
+                        },
+                        480: {
+                            slidesPerView: 1,
+                            spaceBetween: 20,
+                            coverflowEffect: {
+                                rotate: 25,
+                                stretch: 0,
+                                depth: 70,
+                                modifier: 1,
+                            }
+                        },
+                        640: {
+                            slidesPerView: 2,
+                            spaceBetween: 25,
+                        },
+                        768: {
+                            slidesPerView: 2,
+                            spaceBetween: 30,
+                        },
+                        1024: {
+                            slidesPerView: 3,
+                            spaceBetween: 40,
+                        }
+                    }
+                };
+
+                window.swiper = new Swiper('.swiper', swiperOptions);
+                console.log('✅ Swiper inicializado para', isMobile() ? 'móvil' : 'desktop');
+            }
+
+            // Detectar dispositivo móvil
+            function isMobile() {
+                return window.innerWidth <= 768 || /Android|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i.test(navigator.userAgent);
+            }
+
+            // Optimizar eventos táctiles
+            if (isMobile()) {
+                // Prevenir zoom en inputs
+                document.addEventListener('touchstart', function(e) {
+                    if (e.touches.length > 1) {
+                        e.preventDefault();
+                    }
+                }, { passive: false });
+                
+                // Optimizar scrolling
+                let lastTouchEnd = 0;
+                document.addEventListener('touchend', function(e) {
+                    const now = (new Date()).getTime();
+                    if (now - lastTouchEnd <= 300) {
+                        e.preventDefault();
+                    }
+                    lastTouchEnd = now;
+                }, false);
+            }
+
+            // Redimensionar handler optimizado
+            let resizeTimeout;
+            window.addEventListener('resize', function() {
+                clearTimeout(resizeTimeout);
+                resizeTimeout = setTimeout(function() {
+                    if (window.swiper) {
+                        window.swiper.update();
+                    }
+                }, 250);
+            });
+
+            // Certificados (simplificado para evitar duplicación)
+            const certificates = [
+                {
+                    name: "Fundamentos de Angular",
+                    issuer: "OpenWebinars",
+                    date: "Junio 2025",
+                    description: "Curso completo sobre los fundamentos del framework Angular para desarrollo web",
+                    pdfUrl: "pdf/certificado_fundamentos_de_angular.pdf",
+                    icon: "🅰️",
+                    skills: ["Angular", "TypeScript", "Componentes"]
+                },
+                {
+                    name: "Introducción a la Ciberseguridad",
+                    issuer: "Cisco Networking Academy",
+                    date: "Junio 2024",
+                    description: "Fundamentos de ciberseguridad y protección de sistemas informáticos",
+                    pdfUrl: "pdf/_certificate_dicorgir-gmail-com_a54b91af-64a0-471a-bc3b-82eed299f076.pdf",
+                    icon: "🔒",
+                    skills: ["Ciberseguridad", "Seguridad de redes", "Gestión de riesgos"]
+                },
+                {
+                    name: "Especialización en JavaScript: Asincronía, Prototipos y Clases",
+                    issuer: "OpenWebinars",
+                    date: "Enero 2024",
+                    description: "Certificación completa en desarrollo web con HTML, CSS, JavaScript y frameworks modernos",
+                    pdfUrl: "pdf/certificado_especializacion_en_javascript_asincronia_prototipos_y_clases.pdf",
+                    icon: "🌐",
+                    skills: ["JavaScript", "Asincronía", "Prototipos"]
+                },
+                {
+                    name: "Curso de HTML5 y CSS3",
+                    issuer: "OpenWebinars",
+                    date: "Octubre 2024",
+                    description: "Certificación oficial de Oracle para desarrollo con Java SE 11",
+                    pdfUrl: "pdf/certificado_curso_de_html5_y_css3.pdf",
+                    icon: "☕",
+                    skills: ["HTML5", "CSS3", "Desarrollo Web"]
+                },
+                {
+                    name: "Curso de introducción al desarrollo web: HTML y CSS (1/2)",
+                    issuer: "Google",
+                    date: "Agosto 2024",
+                    description: "Diseño web responsivo usando HTML5 y CSS3 moderno",
+                    pdfUrl: "pdf/Curso_de_introducción_al_desarrollo_web_HTML_y_CSS_(1_2)_Google.pdf",
+                    icon: "📱",
+                    skills: ["CSS3", "Responsive Design", "Flexbox", "Grid"]
+                },
+                {
+                    name: "Curso de introducción al desarrollo web: HTML y CSS (2/2)",
+                    issuer: "Google", 
+                    date: "Agosto 2024",
+                    description: "Algoritmos y estructuras de datos con JavaScript",
+                    pdfUrl: "pdf/Curso_de_introducción_al_desarrollo_web_HTML_y_CSS_(2_2)_Google.pdf",
+                    icon: "🧮",
+                    skills: ["JavaScript", "Algorithms", "Data Structures", "Problem Solving"]
+                },
+                {
+                    name: "Google: Inteligencia Artificial y productividad",
+                    issuer: "Santander Open Academy",
+                    date: "Agosto 2024",
+                    description: "Administración avanzada de bases de datos MySQL y PostgreSQL",
+                    pdfUrl: "pdf/787_dicorgir@gmail.com.pdf",
+                    icon: "🗄️",
+                    skills: ["Inteligencia Artificial", "Productividad", "Google Tools"]
+                },
+                {
+                    name: "Curso de C# para principiantes",
+                    issuer: "OpenWebinars",
+                    date: "Julio 2024",
+                    description: "Desarrollo de aplicaciones móviles con Android Studio y Kotlin",
+                    pdfUrl: "pdf/certificado_curso_de_csharp_para_principiantes.pdf",
+                    icon: "📱",
+                    skills: ["C#", ".NET", "Programación Orientada a Objetos"]
+                },
+                {
+                    name: "Introducción a Hibernate",
+                    issuer: "OpenWebinars",
+                    date: "Julio 2024",
+                    description: "Programación avanzada en Python y desarrollo de aplicaciones",
+                    pdfUrl: "pdf/certificado_introducción_a_hibernate.pdf",
+                    icon: "🐍",
+                    skills: ["Hibernate", "Java", "ORM", "Base de Datos"]
+                },
+                {
+                    name: "Curso de Clean Code",
+                    issuer: "OpenWebinars",
+                    date: "Octubre 2024",
+                    description: "Control de versiones avanzado con Git y colaboración en GitHub",
+                    pdfUrl: "pdf/certificado_curso_de_clean_code.pdf",
+                    icon: "🔀",
+                    skills: ["Clean Code", "Buenas Prácticas", "Refactoring"]
+                },
+                {
+                    name: "Fundamentos de JavaScript",
+                    issuer: "OpenWebinars",
+                    date: "Noviembre 2024",
+                    description: "Desarrollo de interfaces responsive usando Bootstrap Framework",
+                    pdfUrl: "pdf/certificado_fundamentos_de_javascript.pdf",
+                    icon: "🎨",
+                    skills: ["JavaScript", "ES6", "DOM", "Eventos"]
+                },
+                {
+                    name: "Python",
+                    issuer: "Node.js Foundation",
+                    date: "Diciembre 2024",
+                    description: "Desarrollo backend con Node.js y construcción de APIs REST",
+                    pdfUrl: "pdf/508_dicorgir@gmail.com.pdf",
+                    icon: "💚",
+                    skills: ["Python", "Programación", "Scripting"]
+                },
+                {
+                    name: "Prevención de Riesgos Laborales",
+                    issuer: "FUNDACIÓN SAFA- Escuelas Profesionales Sagrada Familia",
+                    date: "Mayo 2022",
+                    description: "Containerización de aplicaciones y orquestación con Docker",
+                    pdfUrl: "pdf/Certificado_de_Prevencin_de_Riesgos_Laborales_-Sector_Oficinas.pdf",
+                    icon: "🐳",
+                    skills: ["Prevención de riesgos laborales", "Seguridad"]
+                }
+            ];
+
+            function displayCertificates() {
+                const certificatesContainer = document.querySelector('.certificates');
+                
+                // Limpiar contenido existente
+                certificatesContainer.innerHTML = '';
+                
+                certificates.forEach((cert, index) => {
+                    const skillsHtml = cert.skills.map(skill => 
+                        `<span class="skill-tag">${skill}</span>`
+                    ).join('');
+                    
+                    const certificateDiv = document.createElement('div');
+                    certificateDiv.className = 'certificate';
+                    certificateDiv.style.animationDelay = `${index * 0.1}s`;
+                    
+                    certificateDiv.innerHTML = `
+                        <div class="certificate-header">
+                            <div class="certificate-icon">${cert.icon}</div>
+                            <div class="certificate-date">📅 ${cert.date}</div>
+                        </div>
+                        <h3>${cert.name}</h3>
+                        <p class="certificate-issuer">Emitido por: <strong>${cert.issuer}</strong></p>
+                        <p class="certificate-description">${cert.description}</p>
+                        <div class="certificate-skills">${skillsHtml}</div>
+                        <div class="certificate-actions">
+                            <div class="pdf-preview" onclick="openPdfModal('${cert.pdfUrl}', '${cert.name}')">
+                                <iframe src="${cert.pdfUrl}#toolbar=0&navpanes=0&scrollbar=0" title="Vista previa de ${cert.name}"></iframe>
+                                <div class="pdf-overlay">
+                                    <span>🔍 Clic para ampliar</span>
+                                </div>
+                            </div>
+                            <a href="${cert.pdfUrl}" download="${cert.name.replace(/[^a-zA-Z0-9]/g, '_')}.pdf" class="btn-credential">
+                                📥 Descargar PDF
+                            </a>
+                        </div>
+                    `;
+                    
+                    certificatesContainer.appendChild(certificateDiv);
+                });
+            }
+
+            // Crear modal para PDF
+            function createPdfModal() {
+                const modal = document.createElement('div');
+                modal.className = 'pdf-modal';
+                modal.id = 'pdfModal';
+                modal.innerHTML = `
+                    <div class="pdf-modal-content">
+                        <div class="pdf-modal-header">
+                            <div class="pdf-modal-title"></div>
+                            <button class="pdf-modal-close" onclick="closePdfModal()">✕ Cerrar</button>
+                        </div>
+                        <iframe id="pdfModalFrame" src=""></iframe>
+                    </div>
+                `;
+                document.body.appendChild(modal);
+
+                // Cerrar modal al hacer clic fuera del contenido
+                modal.addEventListener('click', function(e) {
+                    if (e.target === modal) {
+                        closePdfModal();
+                    }
+                });
+            }
+
+            // Función para abrir PDF en modal
+            window.openPdfModal = function(pdfUrl, certificateName) {
+                const modal = document.getElementById('pdfModal');
+                const modalTitle = modal.querySelector('.pdf-modal-title');
+                const modalFrame = document.getElementById('pdfModalFrame');
+                
+                modalTitle.textContent = certificateName;
+                modalFrame.src = pdfUrl;
+                modal.classList.add('show');
+                document.body.style.overflow = 'hidden'; // Prevenir scroll del body
+            };
+
+            // Función para cerrar modal
+            window.closePdfModal = function() {
+                const modal = document.getElementById('pdfModal');
+                const modalFrame = document.getElementById('pdfModalFrame');
+                
+                modal.classList.remove('show');
+                modalFrame.src = ''; // Limpiar iframe
+                document.body.style.overflow = 'auto'; // Restaurar scroll del body
+            };
+
+            // Cerrar modal con tecla ESC
+            document.addEventListener('keydown', function(e) {
+                if (e.key === 'Escape') {
+                    closePdfModal();
+                }
+            });
+
+            // Crear modal y mostrar certificados
+            createPdfModal();
+            
+            // Efecto de escritura para el header
+            const phrases = [
+                "Desarrollador Full Stack",
+                "Especialista en Angular",
+                "Desarrollador Java",
+                "Programador Python",
+                "Creador de Apps Móviles"
+            ];
+            
+            function initTypeEffect() {
+                let currentPhrase = 0;
+                let currentChar = 0;
+                let isDeleting = false;
+                const typingElement = document.getElementById('typing-text');
+                
+                function typeEffect() {
+                    const current = phrases[currentPhrase];
+                    
+                    if (isDeleting) {
+                        typingElement.textContent = current.substring(0, currentChar - 1);
+                        currentChar--;
+                    } else {
+                        typingElement.textContent = current.substring(0, currentChar + 1);
+                        currentChar++;
+                    }
+                    
+                    let typeSpeed = isDeleting ? 50 : 100;
+                    
+                    if (!isDeleting && currentChar === current.length) {
+                        typeSpeed = 2000;
+                        isDeleting = true;
+                    } else if (isDeleting && currentChar === 0) {
+                        isDeleting = false;
+                        currentPhrase = (currentPhrase + 1) % phrases.length;
+                        typeSpeed = 500;
+                    }
+                    
+                    setTimeout(typeEffect, typeSpeed);
+                }
+                
+                setTimeout(typeEffect, 1000);
+            }
+
+            // Inicializar todo
+            console.log('🚀 Iniciando carga de proyectos...');
+            fetchGitHubProjects();
+            displayCertificates();
+            initTypeEffect();
+            
+            // Debug: Limpiar cache si es necesario
+            // localStorage.removeItem('github_projects_cache');
+            // localStorage.removeItem('github_projects_timestamp');
+        });
+    </script>
+</body>
+</html>x
